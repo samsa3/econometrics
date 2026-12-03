@@ -1,0 +1,7 @@
+node_modules/
+.pnpm-store/
+dist/
+.env
+public/audio/*.mp3
+public/audio/proofs/*.mp3
+!public/audio/.gitkeep

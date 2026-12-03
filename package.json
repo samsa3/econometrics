@@ -1,0 +1,30 @@
+{
+  "name": "econometrics-study-site",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "typecheck": "tsc --noEmit",
+    "test:visual": "node --test scripts/visualMath.test.mjs",
+    "preview": "vite preview",
+    "audio:voices": "node scripts/generate-audio.mjs --list-voices",
+    "audio:generate": "node scripts/generate-audio.mjs",
+    "audio:proofs": "node scripts/generate-proof-audio.mjs"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "latest",
+    "@elevenlabs/elevenlabs-js": "latest",
+    "katex": "latest",
+    "lucide-react": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "vite": "latest"
+  },
+  "devDependencies": {
+    "@types/react": "latest",
+    "@types/react-dom": "latest",
+    "typescript": "latest"
+  }
+}
